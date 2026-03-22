@@ -1,0 +1,26 @@
+{
+  "name": "web",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.0",
+    "@vercel/blob": "^0.27.0",
+    "drizzle-orm": "^0.44.0",
+    "nanoid": "^5.1.5",
+    "nuxt": "^4.3.1",
+    "resend": "^6.0.0",
+    "vue": "^3.5.28",
+    "vue-router": "^4.6.4",
+    "zod": "^3.25.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.5"
+  }
+}
